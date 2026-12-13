@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bảng giá</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <h1>BẢNG GIÁ</h1>
+    <p>Vuốt hoặc bấm để xem bảng giá</p>
+  </header>
+<main class="viewer">
+    <button class="nav-btn prev" id="prevBtn">&#10094;</button>
+    <div class="image-container" id="imageContainer">
+      <div class="empty">Đang tải bảng giá...</div>
+      <img id="priceImage" alt="Bảng giá">
+    </div>
+    <button class="nav-btn next" id="nextBtn">&#10095;</button>
+  </main>
+
+  <div class="counter">
+    <span id="currentPage">0</span> / <span id="totalPage">0</span>
+  </div>
+  <div class="dots" id="dots"></div>
+
+  <div class="fullscreen" id="fullscreen">
+    <button class="close-btn" id="closeBtn">&times;</button>
+    <button class="full-prev" id="fullPrev">&#10094;</button>
+    <img id="fullImage" alt="Bảng giá">
+    <button class="full-next" id="fullNext">&#10095;</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
